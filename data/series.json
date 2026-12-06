@@ -1,0 +1,68 @@
+[
+    {
+        "id": 1,
+        "title": "Breaking Bad",
+        "description": "Un profesor de química comienza a fabricar drogas después de recibir una noticia que cambia su vida.",
+        "genre": "Drama y suspense",
+        "year": 2008,
+        "seasons": 5,
+        "episodes": 62,
+        "image": "breaking-bad.png",
+        "featured": true
+    },
+    {
+        "id": 2,
+        "title": "Stranger Things",
+        "description": "Un grupo de amigos descubre fenómenos sobrenaturales en su pequeño pueblo.",
+        "genre": "Ciencia ficción y terror",
+        "year": 2016,
+        "seasons": 4,
+        "episodes": 34,
+        "image": "stranger-things.png",
+        "featured": true
+    },
+    {
+        "id": 3,
+        "title": "The Last of Us",
+        "description": "Un superviviente y una joven emprenden un peligroso viaje por un mundo devastado.",
+        "genre": "Drama y aventura",
+        "year": 2023,
+        "seasons": 2,
+        "episodes": 16,
+        "image": "the-last-of-us.png",
+        "featured": true
+    },
+    {
+        "id": 4,
+        "title": "The Witcher",
+        "description": "Geralt de Rivia, un cazador de monstruos, intenta encontrar su lugar en un mundo lleno de peligros.",
+        "genre": "Fantasía y aventura",
+        "year": 2019,
+        "seasons": 3,
+        "episodes": 24,
+        "image": "the-witcher-series.png",
+        "featured": false
+    },
+    {
+        "id": 5,
+        "title": "Game of Thrones",
+        "description": "Varias familias poderosas luchan por controlar el Trono de Hierro.",
+        "genre": "Fantasía y drama",
+        "year": 2011,
+        "seasons": 8,
+        "episodes": 73,
+        "image": "game-of-thrones.png",
+        "featured": false
+    },
+    {
+        "id": 6,
+        "title": "Sherlock",
+        "description": "Sherlock Holmes utiliza su extraordinaria capacidad de observación para resolver misterios.",
+        "genre": "Misterio y drama",
+        "year": 2010,
+        "seasons": 4,
+        "episodes": 13,
+        "image": "sherlock.png",
+        "featured": false
+    }
+]

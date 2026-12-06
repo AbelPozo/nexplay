@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NEXPLAY - Precios</title>
+        <base href="../">
+        <link rel="stylesheet" href="styles/style.css">
+    </head>
+
+    <body>
+        <script>
+            if (localStorage.getItem("theme") === "dark") {
+                document.body.classList.add("dark-mode");
+            }
+        </script>
+
+        <header>
+            <div class="logo">
+                <h1>NEXPLAY</h1>
+            </div>
+
+            <nav>
+                <a href="index.html" data-i18n="header.home">Inicio</a>
+                <a href="contact/catalog.html" data-i18n="header.catalog">Catálogo</a>
+                <a href="contact/pricing.html" data-i18n="header.pricing">Precios</a>
+            </nav>
+
+            <div class="header-options">
+                <button id="languageButton">ES / EN</button>
+                <button id="themeButton" data-i18n="header.theme">Modo oscuro</button>
+            </div>
+        </header>
+
+        <main>
+            <section>
+                <h2 data-i18n="pricing.title">Nuestros planes</h2>
+
+                <div id="subscriptionPlans"></div>
+            </section>
+        </main>
+
+        <div id="paymentModal" class="payment-modal hidden">
+            <div class="payment-content">
+                <h2 data-i18n="payment.title">Finalizar suscripción</h2>
+
+                <p id="selectedPlan"></p>
+
+                <form id="paymentForm">
+                    <input type="text" data-i18n="payment.namePlaceholder" placeholder="Nombre completo" required>
+                    <input type="email" data-i18n="payment.emailPlaceholder" placeholder="Correo electrónico" required>
+                    <input type="text" data-i18n="payment.cardPlaceholder" placeholder="Número de tarjeta" required>
+                    <input type="text" data-i18n="payment.expirationPlaceholder" placeholder="Fecha de caducidad" required>
+                    <input type="text" data-i18n="payment.cvvPlaceholder" placeholder="CVV" required>
+
+                    <button type="submit" data-i18n="payment.confirm">Confirmar pago</button>
+                    <button type="button" id="cancelPayment" data-i18n="payment.cancel">Cancelar</button>
+                </form>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 NEXPLAY. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+        </footer>
+
+        <script type="module" src="scripts/app.js"></script>
+    </body>
+</html>

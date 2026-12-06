@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "title": "Minecraft",
+        "description": "Explora mundos infinitos y construye todo lo que puedas imaginar.",
+        "genre": "Sandbox",
+        "platform": "PC",
+        "image": "minecraft.png",
+        "featured": true
+    },
+    {
+        "id": 2,
+        "title": "Red Dead Redemption 2",
+        "description": "Vive una aventura de mundo abierto ambientada en el Salvaje Oeste.",
+        "genre": "Acción y aventura",
+        "platform": "PC",
+        "image": "red-dead-redemption-2.png",
+        "featured": true
+    },
+    {
+        "id": 3,
+        "title": "Cyberpunk 2077",
+        "description": "Explora Night City en una aventura futurista de mundo abierto.",
+        "genre": "Rol",
+        "platform": "PC",
+        "image": "cyberpunk-2077.png",
+        "featured": true
+    },
+    {
+        "id": 4,
+        "title": "The Witcher 3",
+        "description": "Acompaña a Geralt de Rivia en una aventura de fantasía.",
+        "genre": "Rol y aventura",
+        "platform": "PC",
+        "image": "the-witcher-3.png",
+        "featured": false
+    },
+    {
+        "id": 5,
+        "title": "Elden Ring",
+        "description": "Descubre un enorme mundo de fantasía lleno de desafíos.",
+        "genre": "Acción y rol",
+        "platform": "PC",
+        "image": "elden-ring.png",
+        "featured": false
+    },
+    {
+        "id": 6,
+        "title": "Hogwarts Legacy",
+        "description": "Descubre el mundo mágico de Harry Potter en una aventura propia.",
+        "genre": "Aventura",
+        "platform": "PC",
+        "image": "hogwarts-legacy.png",
+        "featured": false
+    }
+]

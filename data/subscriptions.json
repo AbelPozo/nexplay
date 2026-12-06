@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Básico",
+        "description": "Perfecto para empezar a disfrutar de NEXPLAY.",
+        "price": 5.99,
+        "features": [
+            "Acceso a películas y series",
+            "Calidad HD",
+            "Un dispositivo simultáneo",
+            "Catálogo limitado de videojuegos"
+        ],
+        "recommended": false
+    },
+    {
+        "id": 2,
+        "name": "Premium",
+        "description": "Disfruta de todo el entretenimiento sin límites.",
+        "price": 9.99,
+        "features": [
+            "Acceso completo a películas y series",
+            "Acceso completo a videojuegos",
+            "Calidad Full HD",
+            "Dos dispositivos simultáneos"
+        ],
+        "recommended": true
+    },
+    {
+        "id": 3,
+        "name": "Ultimate",
+        "description": "La experiencia NEXPLAY más completa.",
+        "price": 14.99,
+        "features": [
+            "Acceso completo a todo el catálogo",
+            "Calidad 4K",
+            "Cuatro dispositivos simultáneos",
+            "Acceso anticipado a contenido seleccionado",
+            "Experiencia sin anuncios"
+        ],
+        "recommended": false
+    }
+]

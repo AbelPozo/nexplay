@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "title": "Interstellar",
+        "description": "Un grupo de exploradores viaja más allá de nuestra galaxia en busca de un nuevo hogar para la humanidad.",
+        "genre": "Ciencia ficción",
+        "year": 2014,
+        "duration": 169,
+        "image": "interstellar.png",
+        "featured": true
+    },
+    {
+        "id": 2,
+        "title": "Inception",
+        "description": "Un ladrón especializado en infiltrarse en los sueños recibe una misión extraordinaria.",
+        "genre": "Ciencia ficción y acción",
+        "year": 2010,
+        "duration": 148,
+        "image": "inception.png",
+        "featured": true
+    },
+    {
+        "id": 3,
+        "title": "The Dark Knight",
+        "description": "Batman se enfrenta a una nueva amenaza que pone en peligro Gotham City.",
+        "genre": "Acción",
+        "year": 2008,
+        "duration": 152,
+        "image": "the-dark-knight.png",
+        "featured": true
+    },
+    {
+        "id": 4,
+        "title": "Avatar",
+        "description": "Un antiguo marine llega a Pandora y descubre un mundo completamente diferente.",
+        "genre": "Ciencia ficción y aventura",
+        "year": 2009,
+        "duration": 162,
+        "image": "avatar.png",
+        "featured": false
+    },
+    {
+        "id": 5,
+        "title": "Gladiator",
+        "description": "Un general romano busca justicia después de perderlo todo.",
+        "genre": "Acción y drama",
+        "year": 2000,
+        "duration": 155,
+        "image": "gladiator.png",
+        "featured": false
+    },
+    {
+        "id": 6,
+        "title": "The Matrix",
+        "description": "Un programador descubre que la realidad que conoce esconde un gran secreto.",
+        "genre": "Ciencia ficción y acción",
+        "year": 1999,
+        "duration": 136,
+        "image": "the-matrix.png",
+        "featured": false
+    }
+]

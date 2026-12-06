@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>NEXPLAY - Tu entretenimiento en un solo lugar</title>
+        <link rel="stylesheet" href="styles/style.css">
+    </head>
+
+    <body>
+        <script>
+            if (localStorage.getItem("theme") === "dark") {
+                document.body.classList.add("dark-mode");
+            }
+        </script>
+
+        <header>
+            <div class="logo">
+                <h1>NEXPLAY</h1>
+            </div>
+
+            <nav>
+                <a href="index.html" data-i18n="header.home">Inicio</a>
+                <a href="contact/catalog.html" data-i18n="header.catalog">Catálogo</a>
+                <a href="contact/pricing.html" data-i18n="header.pricing">Precios</a>
+            </nav>
+
+            <div class="header-options">
+                <button id="languageButton">ES / EN</button>
+                <button id="themeButton" data-i18n="header.theme">Modo oscuro</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h2 data-i18n="home.title">Todo tu entretenimiento en un solo lugar</h2>
+
+                <p data-i18n="home.subtitle">Disfruta de videojuegos, películas y series con NEXPLAY.</p>
+
+                <div class="hero-buttons">
+                    <a href="contact/catalog.html" data-i18n="home.explore">Explorar catálogo</a>
+                    <a href="contact/pricing.html" data-i18n="home.plans">Ver suscripciones</a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 NEXPLAY. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+        </footer>
+
+        <script type="module" src="scripts/app.js"></script>
+    </body>
+</html>

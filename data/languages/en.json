@@ -1,0 +1,163 @@
+{
+    "header": {
+        "home": "Home",
+        "catalog": "Catalog",
+        "pricing": "Pricing",
+        "contact": "Contact",
+        "login": "Log in",
+        "subscribe": "Subscribe",
+        "theme": "Dark mode",
+        "lightTheme": "Light mode"
+    },
+    "home": {
+        "title": "All your entertainment in one place",
+        "subtitle": "Enjoy video games, movies and TV shows with NEXPLAY.",
+        "explore": "Explore catalog",
+        "plans": "View subscriptions",
+        "featured": "Featured content",
+        "games": "Video games",
+        "movies": "Movies",
+        "series": "TV shows"
+    },
+    "catalog": {
+        "title": "Our catalog",
+        "description": "Discover all the entertainment available on NEXPLAY.",
+        "all": "All",
+        "games": "Video games",
+        "movies": "Movies",
+        "series": "TV shows",
+        "search": "Search content..."
+    },
+    "pricing": {
+        "title": "Choose your subscription",
+        "description": "Find the plan that suits you best.",
+        "monthly": "per month",
+        "subscribe": "Choose plan",
+        "recommended": "Recommended"
+    },
+    "payment": {
+        "title": "Complete your subscription",
+        "name": "Full name",
+        "email": "Email address",
+        "card": "Card number",
+        "expiration": "Expiration date",
+        "cvv": "CVV",
+        "confirm": "Confirm payment",
+        "cancel": "Cancel",
+        "success": "Subscription successfully activated!"
+    },
+    "footer": {
+        "rights": "All rights reserved."
+    },
+    "subscriptions": {
+        "1": {
+            "name": "Basic",
+            "description": "Perfect to start enjoying NEXPLAY.",
+            "features": [
+                "Access to movies and TV shows",
+                "HD quality",
+                "One simultaneous device",
+                "Limited video game catalog"
+            ]
+        },
+        "2": {
+            "name": "Premium",
+            "description": "Enjoy all entertainment without limits.",
+            "features": [
+                "Full access to movies and TV shows",
+                "Full access to video games",
+                "Full HD quality",
+                "Two simultaneous devices"
+            ]
+        },
+        "3": {
+            "name": "Ultimate",
+            "description": "The most complete NEXPLAY experience.",
+            "features": [
+                "Full access to the entire catalog",
+                "4K quality",
+                "Four simultaneous devices",
+                "Early access to selected content",
+                "Ad-free experience"
+            ]
+        }
+    },
+    "games": {
+        "1": {
+            "description": "Explore infinite worlds and build anything you can imagine.",
+            "genre": "Sandbox"
+        },
+        "2": {
+            "description": "Experience an open-world adventure set in the Wild West.",
+            "genre": "Action and adventure"
+        },
+        "3": {
+            "description": "Explore Night City in a futuristic open-world adventure.",
+            "genre": "Role-playing"
+        },
+        "4": {
+            "description": "Join Geralt of Rivia on a fantasy adventure.",
+            "genre": "Role-playing and adventure"
+        },
+        "5": {
+            "description": "Discover a vast fantasy world full of challenges.",
+            "genre": "Action and role-playing"
+        },
+        "6": {
+            "description": "Discover the magical world of Harry Potter in your own adventure.",
+            "genre": "Adventure"
+        }
+    },
+    "movies": {
+        "1": {
+            "description": "A group of explorers travels beyond our galaxy in search of a new home for humanity.",
+            "genre": "Science fiction"
+        },
+        "2": {
+            "description": "A skilled thief who infiltrates people's dreams receives an extraordinary mission.",
+            "genre": "Science fiction and action"
+        },
+        "3": {
+            "description": "Batman faces a new threat that puts Gotham City in danger.",
+            "genre": "Action"
+        },
+        "4": {
+            "description": "A former marine arrives on Pandora and discovers a completely different world.",
+            "genre": "Science fiction and adventure"
+        },
+        "5": {
+            "description": "A Roman general seeks justice after losing everything.",
+            "genre": "Action and drama"
+        },
+        "6": {
+            "description": "A programmer discovers that the reality he knows hides a great secret.",
+            "genre": "Science fiction and action"
+        }
+    },
+    "series": {
+        "1": {
+            "description": "A chemistry teacher starts making drugs after receiving life-changing news.",
+            "genre": "Drama and thriller"
+        },
+        "2": {
+            "description": "A group of friends discovers supernatural events in their small town.",
+            "genre": "Science fiction and horror"
+        },
+        "3": {
+            "description": "A survivor and a young girl embark on a dangerous journey through a devastated world.",
+            "genre": "Drama and adventure"
+        },
+        "4": {
+            "description": "Geralt of Rivia, a monster hunter, tries to find his place in a world full of dangers.",
+            "genre": "Fantasy and adventure"
+        },
+        "5": {
+            "description": "Several powerful families fight to control the Iron Throne.",
+            "genre": "Fantasy and drama"
+        },
+        "6": {
+            "description": "Sherlock Holmes uses his extraordinary powers of observation to solve mysteries.",
+            "genre": "Mystery and drama"
+        }
+    }
+}
