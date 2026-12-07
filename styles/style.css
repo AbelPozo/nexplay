@@ -96,16 +96,37 @@ section h3 {
     color: #9147ff;
 }
 
-#featuredGames,
-#featuredMovies,
-#featuredSeries {
-    margin-bottom: 40px;
-}
-
 #subscriptionPlans {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     gap: 25px;
+}
+
+.subscription-card {
+    display: flex;
+    flex-direction: column;
+    width: 280px;
+    height: 420px;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.subscription-card ul {
+    flex-grow: 1;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.subscription-card button {
+    margin-top: auto;
+}
+
+.recommended {
+    display: block;
+    height: 20px;
+    margin-bottom: 15px;
 }
 
 footer {

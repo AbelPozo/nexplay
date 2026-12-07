@@ -14,26 +14,13 @@ async function InitializeApp() {
 
     ApplyTranslations();
 
-    if (document.getElementById("featuredGames") ||
-        document.getElementById("catalogGames")) {
+    if (document.getElementById("catalogGames")) {
 
         await catalogController.LoadCatalog();
 
-        if (document.getElementById("featuredGames")) {
-
-            ShowFeaturedGames();
-            ShowFeaturedMovies();
-            ShowFeaturedSeries();
-
-        }
-
-        if (document.getElementById("catalogGames")) {
-
-            ShowCatalogGames();
-            ShowCatalogMovies();
-            ShowCatalogSeries();
-
-        }
+        ShowCatalogGames();
+        ShowCatalogMovies();
+        ShowCatalogSeries();
 
     }
 
@@ -42,10 +29,6 @@ async function InitializeApp() {
         await subscriptionController.LoadSubscriptions();
         ShowSubscriptions();
 
-    }
-
-    if (document.getElementById("contactForm")) {
-        InitializeContactForm();
     }
 
 }
@@ -60,7 +43,13 @@ function ApplyTranslations() {
 
             const keys = element.getAttribute("data-i18n").split(".");
 
-            element.textContent = languageController.GetText(keys[0], keys[1]);
+            const translation = languageController.GetText(keys[0], keys[1]);
+
+            if (element.hasAttribute("placeholder")) {
+                element.placeholder = translation;
+            } else {
+                element.textContent = translation;
+            }
 
         }
 
@@ -98,14 +87,6 @@ async function ChangeLanguage() {
 
     ApplyTranslations();
 
-    if (document.getElementById("featuredGames")) {
-
-        ShowFeaturedGames();
-        ShowFeaturedMovies();
-        ShowFeaturedSeries();
-
-    }
-
     if (document.getElementById("catalogGames")) {
 
         ShowCatalogGames();
@@ -117,96 +98,6 @@ async function ChangeLanguage() {
     if (document.getElementById("subscriptionPlans")) {
         ShowSubscriptions();
     }
-
-}
-
-function ShowFeaturedGames() {
-
-    const container = document.getElementById("featuredGames");
-
-    while (container.children.length > 1) {
-        container.removeChild(container.lastChild);
-    }
-
-    const games = catalogController.games.filter(game => game.featured);
-
-    games.forEach(game => {
-
-        const translation = languageController.GetText(
-            "games",
-            game.id.toString()
-        );
-
-        container.innerHTML += `
-            <div class="content-card">
-                <img src="resources/images/${game.image}" alt="${game.title}">
-                <h4>${game.title}</h4>
-                <p>${translation.description}</p>
-                <span>${translation.genre}</span>
-            </div>
-        `;
-
-    });
-
-}
-
-function ShowFeaturedMovies() {
-
-    const container = document.getElementById("featuredMovies");
-
-    while (container.children.length > 1) {
-        container.removeChild(container.lastChild);
-    }
-
-    const movies = catalogController.movies.filter(movie => movie.featured);
-
-    movies.forEach(movie => {
-
-        const translation = languageController.GetText(
-            "movies",
-            movie.id.toString()
-        );
-
-        container.innerHTML += `
-            <div class="content-card">
-                <img src="resources/images/${movie.image}" alt="${movie.title}">
-                <h4>${movie.title}</h4>
-                <p>${translation.description}</p>
-                <span>${translation.genre} | ${movie.year}</span>
-            </div>
-        `;
-
-    });
-
-}
-
-function ShowFeaturedSeries() {
-
-    const container = document.getElementById("featuredSeries");
-
-    while (container.children.length > 1) {
-        container.removeChild(container.lastChild);
-    }
-
-    const series = catalogController.series.filter(item => item.featured);
-
-    series.forEach(item => {
-
-        const translation = languageController.GetText(
-            "series",
-            item.id.toString()
-        );
-
-        container.innerHTML += `
-            <div class="content-card">
-                <img src="resources/images/${item.image}" alt="${item.title}">
-                <h4>${item.title}</h4>
-                <p>${translation.description}</p>
-                <span>${translation.genre} | ${item.year}</span>
-            </div>
-        `;
-
-    });
 
 }
 
@@ -313,15 +204,15 @@ function ShowSubscriptions() {
             features += `<li>${feature}</li>`;
         });
 
-        let recommended = "";
+        let recommended = "&nbsp;";
 
         if (subscription.recommended) {
-            recommended = `<span class="recommended">${languageController.GetText("pricing", "recommended")}</span>`;
+            recommended = languageController.GetText("pricing", "recommended");
         }
 
         container.innerHTML += `
             <div class="subscription-card">
-                ${recommended}
+                <span class="recommended">${recommended}</span>
                 <h3>${translation.name}</h3>
                 <p>${translation.description}</p>
                 <h4>${subscription.price.toFixed(2)} € / ${languageController.GetText("pricing", "monthly")}</h4>
@@ -379,40 +270,12 @@ function ClosePaymentModal() {
 
 }
 
-function InitializeContactForm() {
-
-    document.getElementById("contactForm").addEventListener("submit", event => {
-
-        event.preventDefault();
-
-        if (languageController.currentLanguage === "es") {
-            alert("¡Tu mensaje se ha enviado correctamente!");
-        } else {
-            alert("Your message has been sent successfully!");
-        }
-
-        document.getElementById("contactForm").reset();
-
-    });
-
-}
-
 document.getElementById("themeButton").addEventListener("click", () => {
     themeController.ToggleTheme();
     UpdateThemeButton();
 });
 
 document.getElementById("languageButton").addEventListener("click", ChangeLanguage);
-
-const subscribeButton = document.getElementById("subscribeButton");
-
-if (subscribeButton) {
-
-    subscribeButton.addEventListener("click", () => {
-        document.getElementById("subscriptions").scrollIntoView();
-    });
-
-}
 
 const cancelPayment = document.getElementById("cancelPayment");
 

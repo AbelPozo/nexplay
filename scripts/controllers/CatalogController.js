@@ -12,13 +12,13 @@ export class CatalogController {
 
     async LoadCatalog() {
 
-        const gamesResponse = await fetch("/data/games.json");
+        const gamesResponse = await fetch("data/games.json");
         const gamesData = await gamesResponse.json();
 
-        const moviesResponse = await fetch("/data/movies.json");
+        const moviesResponse = await fetch("data/movies.json");
         const moviesData = await moviesResponse.json();
 
-        const seriesResponse = await fetch("/data/series.json");
+        const seriesResponse = await fetch("data/series.json");
         const seriesData = await seriesResponse.json();
 
         this.games = gamesData.map(game =>

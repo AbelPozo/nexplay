@@ -9,7 +9,7 @@ export class SubscriptionController {
 
     async LoadSubscriptions() {
 
-        const response = await fetch("/data/subscriptions.json");
+        const response = await fetch("data/subscriptions.json");
         const subscriptionsData = await response.json();
 
         this.subscriptions = subscriptionsData.map(subscription =>
